@@ -1,0 +1,38 @@
+{
+    "Empresa": "UNICLINIC",
+    "Correlativo": "1",
+    "FechaEmision": "2022-02-18",
+    "FechaResumen": "2022-02-18",
+    "Moneda": "PEN",
+    "Documentos": [
+        {
+            "Tipo": "03",
+            "SerieNro": "B001-1",
+            "DocReferencia": "",
+            "Estado": "3",
+            "Cliente": {
+                "TipoDoc": "CARNET DE EXTRANJERIA",
+                "NumDoc": "741009000123"
+            },
+            "SubTotal": "200.00",
+            "Igv": "36.00",
+            "Total": "236.00"
+        },
+        {
+            "Tipo": "07",
+            "SerieNro": "B001-4",
+            "DocReferencia": {
+                "TipoDoc": "03",
+                "SerieNro": "B001-122"
+            },
+            "Estado": "1",
+            "Cliente": {
+                "TipoDoc": "DNI",
+                "NumDoc": "74100900"
+            },
+            "SubTotal": "200.00",
+            "Igv": "36.00",
+            "Total": "236.00"
+        }
+    ]
+}

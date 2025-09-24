@@ -1,0 +1,18 @@
+#No se cargaran los certificados de las empresas
+*cert_CENFARMA.pem
+*cert_INOVALAB.pem
+*cert_UNICLINIC.pem
+*cenfarma_copy.pfx
+*cenfarma.cer
+*Certificado_CENFARMA.pfx
+*Certificado_INOVALAB.pfx
+*Certificado_UNICLINIC.pfx
+
+#ignoramos el archivo de Ejemplo en donde se muestra el paso a paso de la facturacion
+*ejemplo_.php
+
+#no se cargara las data de las empresas que usen el api
+**/CENFARMA
+**/DEVELOPER
+**/INOVALAB
+**/UNICLINIC

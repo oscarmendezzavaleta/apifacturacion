@@ -1,0 +1,74 @@
+POST https://facturacionuci.azurewebsites.net/resumen
+Content-Type: application/json
+
+{
+	"Empresa": "PRUEBA",
+	"Correlativo": 3425,
+	"FechaEmision": "2023-05-19",
+	"FechaResumen": "2023-05-19",
+	"Moneda": "PEN",
+	"Documentos": [{
+		"Tipo": "03",
+		"SerieNro": "B001-00000410",
+		"DocReferencia": null,
+		"Estado": "1",
+		"Cliente": {
+			"TipoDoc": "DNI",
+			"NumDoc": "18162610       "
+		},
+		"SubTotal": 16.95,
+		"Igv": 3.05,
+		"Total": 20.00
+	}, {
+		"Tipo": "03",
+		"SerieNro": "B001-00000411",
+		"DocReferencia": null,
+		"Estado": "1",
+		"Cliente": {
+			"TipoDoc": "DNI",
+			"NumDoc": "18162610       "
+		},
+		"SubTotal": 16.95,
+		"Igv": 3.05,
+		"Total": 20.00
+	}, {
+		"Tipo": "03",
+		"SerieNro": "B001-00000412",
+		"DocReferencia": null,
+		"Estado": "1",
+		"Cliente": {
+			"TipoDoc": "DNI",
+			"NumDoc": "45296584       "
+		},
+		"SubTotal": 186.44,
+		"Igv": 33.56,
+		"Total": 220.00
+	}, {
+		"Tipo": "07",
+		"SerieNro": "B001-00000010",
+		"DocReferencia": {
+			"TipoDoc": "03",
+			"SerieNro": "B001-00000409"
+		},
+		"Estado": "1",
+		"Cliente": {
+			"TipoDoc": "DNI",
+			"NumDoc": "02793321       "
+		},
+		"SubTotal": 16.95,
+		"Igv": 3.05,
+		"Total": 20.00
+	}]
+}
+###
+
+
+POST https://facturacionuci.azurewebsites.net/resumen-consulta
+Content-Type: application/json
+
+{
+	"Empresa": "INOVALAB",
+	"Ticket": "400000042214922",
+	"Xml": "20605456198-RC-20230531-1"
+}
+###

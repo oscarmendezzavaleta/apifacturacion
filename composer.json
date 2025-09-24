@@ -1,0 +1,10 @@
+{
+    "require": {
+        "greenter/xml": "^4.3",
+        "greenter/xmldsig": "^5.0",
+        "greenter/ws": "^4.3",
+        "greenter/xml-parser": "^4.3",
+        "greenter/report": "^4.3",
+        "greenter/lite": "^4.3"
+    }
+}
