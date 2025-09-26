@@ -1,5 +1,19 @@
 {
-    "Empresa": "UNICLINIC",
+    "Empresa": {
+        "Ruc": "20608245163",
+        "RazonSocial": "UNISANA S.A.C.",
+        "NombreComercial": "UNICLINIC",
+        "Direccion": {
+            "Ubigeo": "150101",
+            "CodigoPais": "PE",
+            "Departamento": "LA LIBERTAD",
+            "Provincia": "TRUJILLO", 
+            "Distrito": "TRUJILLO",
+            "Urbanizacion": "CENTRO DE LIMA",
+            "Direccion": "CAL.LOS RUBIES NRO. 225",
+            "CodLocal": "0000"
+        }
+    },
     "Cliente": {
         "Nombre": "EMPRESA 1 S.A.C.",
         "TipoDoc": "RUC",

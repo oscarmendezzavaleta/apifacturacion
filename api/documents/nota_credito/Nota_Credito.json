@@ -1,16 +1,30 @@
 {
-    "Empresa": "DEVELOPER",
+    "Empresa": {
+        "Ruc": "20608245163",
+        "RazonSocial": "UNISANA S.A.C.",
+        "NombreComercial": "UNICLINIC",
+        "Direccion": {
+            "Ubigeo": "150101",
+            "CodigoPais": "PE",
+            "Departamento": "LA LIBERTAD",
+            "Provincia": "TRUJILLO", 
+            "Distrito": "TRUJILLO",
+            "Urbanizacion": "CENTRO DE LIMA",
+            "Direccion": "CAL.LOS RUBIES NRO. 225",
+            "CodLocal": "0000"
+        }
+    },
     "Cliente": {
         "Nombre": "JUAN PEREZ",
         "TipoDoc": "CARNET DE EXTRANJERIA",
         "NumDoc": "741009000123"
     },
-    "Serie": "B001",
+    "Serie": "FC01",
     "Correlativo": "1",
     "FechaEmision": "2022-02-16 17:30:00",
     "DocAfectado": {
-        "TipoDoc": "03",
-        "SerieNro": "B001-122"
+        "TipoDoc": "01",
+        "SerieNro": "F001-123"
     },
     "CodMotivo":"07",
     "DescripMotivo": "DEVOLUCION POR ITEM",
