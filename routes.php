@@ -1,7 +1,13 @@
 <?php
 session_start();
- $GLOBALS["url"] = "/API_Facturacion_Sunat";
- require_once("{$_SERVER['DOCUMENT_ROOT']}".$GLOBALS["url"]."/router.php");
+ //  $GLOBALS["url"] = "/API_Facturacion_Sunat";
+//   require_once("{$_SERVER['DOCUMENT_ROOT']}".$GLOBALS["url"]."/router.php");
+  $projectDir = str_replace('\\','/', __DIR__);
+  $docRoot    = str_replace('\\','/', rtrim($_SERVER['DOCUMENT_ROOT'], '/'));
+  $basePath   = preg_replace('#^'.preg_quote($docRoot, '#').'#', '', $projectDir);
+  if ($basePath === false) { $basePath = ''; }
+  $GLOBALS["url"] = $basePath;
+  require_once(__DIR__."/router.php");
 //require_once("{$_SERVER['DOCUMENT_ROOT']}"."/API_Facturacion_Sunat/router.php");
 
 // ##################################################

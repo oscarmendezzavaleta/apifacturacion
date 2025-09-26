@@ -43,9 +43,20 @@ if (isset($factura->Empresa)) {
 
 /* Determinamos la Configuracion para el CERTIFICADO */
 $see = require __DIR__ . '/../../config/config.php';
+if (is_array($see) && isset($see['error']) && $see['error'] === true) {
+    $Respuesta = Resp2($see['code'] ?? '', 'ERROR', $see['message'] ?? 'Error de configuración', '', '');
+    envio_json($Respuesta);
+    exit();
+}
 
 /* Determinamos la Empresa Emisora */
 $company = require __DIR__ . '/../../config/config_company.php';
+if (is_array($company) && isset($company['error']) && $company['error'] === true) {
+    $Respuesta = Resp2($company['code'] ?? '', 'ERROR', $company['message'] ?? 'Empresa no válida', '', '');
+    envio_json($Respuesta);
+    exit();
+}
+
 $invoice->setCompany($company); //DATOS DE LA EMPRESA QUE EMITE EL COMPROBANTE 
 
 /* validamos y completamos los DATOS DEL CLIENTE */
@@ -247,7 +258,7 @@ if (isset($factura->Detalle)) {
 $result = $see->send($invoice);
 
 /* Validamos si el directorio Existe o caso contrario es creado*/
-$fileDir = __DIR__ . '/../../../data/files/' . $empresa;
+$fileDir = __DIR__ . '/../../../data/files/' . $empresa->Ruc.'/facturas';
 if (!file_exists($fileDir)) {
     mkdir($fileDir, 0777, true);
 }

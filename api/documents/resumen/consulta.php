@@ -36,8 +36,16 @@ if (
 /* Determinamos la Configuracion para el CERTIFICADO */
 $see = require __DIR__ . '/../../config/config.php';
 
+/* Determinamos la Configuracion para el CERTIFICADO */
+$see = require __DIR__ . '/../../config/config.php';
+if (is_array($see) && isset($see['error']) && $see['error'] === true) {
+    $Respuesta = Resp2($see['code'] ?? '', 'ERROR', $see['message'] ?? 'Error de configuración', '', '');
+    envio_json($Respuesta);
+    exit();
+}
+
 /* Validamos si el directorio Existe o caso contrario es creado*/
-$fileDir = __DIR__ . '/../../../data/files/' . $empresa;
+$fileDir = __DIR__ . '/../../../data/files/' . $empresa->Ruc.'/resumen';
 if (!file_exists($fileDir)) {
     mkdir($fileDir, 0777, true);
 }
